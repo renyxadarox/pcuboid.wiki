@@ -120,7 +120,7 @@ There are two stages of this algorithm:
 * find z with z^2 ≡ -1 mod p
 * use z to find x and y, where p = x^2 + y^2
 
-If a is a quadratic nonresidue modulo p then a^{(p-1)/2 ≡ -1 mod p so we can take z ≡ a^(p-1)/4 mod p (and that is easily computed by modular exponentiation). How does one find quadratic nonresidues? In fact, exactly half of the numbers 1, ..., p-1 have the desired property. We do not know a deterministic process for finding such a number, but they appear to be distributed randomly so we can just try numbers at random until we find one and each trial has a 50% chance of success. Even if we are trying 1000 digit numbers it is unlikely that we will not find a solution before the 5000th trial, so for computational purposes, it is probably worth keeping a list of the first 6542 primes. It is precisely so many primes under 2^{16=65536.
+If a is a quadratic nonresidue modulo p then a^(p-1)/2 ≡ -1 mod p so we can take z ≡ a^(p-1)/4 mod p (and that is easily computed by modular exponentiation). How does one find quadratic nonresidues? In fact, exactly half of the numbers 1, ..., p-1 have the desired property. We do not know a deterministic process for finding such a number, but they appear to be distributed randomly so we can just try numbers at random until we find one and each trial has a 50% chance of success. Even if we are trying 1000 digit numbers it is unlikely that we will not find a solution before the 5000th trial, so for computational purposes, it is probably worth keeping a list of the first 6542 primes. It is precisely so many primes under 2^16=65536.
 
 Compute the greatest common divisor of p and z+i using the Euclidean algorithm for the Gaussian integers. The answer will be x+yi where x^2+y^2=p.
 
@@ -131,7 +131,7 @@ Compute the greatest common divisor of p and z+i using the Euclidean algorithm f
 
 Given g = p(1)^a(1)·p(2)^a(2)·...·p(n)^a(n), where p(i) are distinct primes and p(i) ≡ 1 mod 4. How many distinct primes g can have as its factors? It's not difficult to prove that 11 is the largest amount of different prime factors of the form p=4k+1 for numbers g ≡ 1 mod 4 under 2^63. For instance 8418894903232764925 = 5^2 · 13 · 17^2 · 29 · 37 · 41 · 53 · 61 · 73 · 89 · 97 has 11 different factors. Numbers 6437978455413290825^2 and 8418894903232764925^2 have the largest amount of Girard representations among g^2 for numbers g ≡ 1 mod 4 under 2^63. According to Dirihlet's formula: [((4+1)(4+1)(2+1)(2+1)(2+1)(2+1)(2+1)(2+1)(2+1)(2+1)(2+1)+1)/2] = 246038.
 
-Probably we have to turn aside and explain why 2^{63 was chosen as a higher limit for investigated numbers. The reason is very simple: as we know, most of modern computer CPUs are built on x86_64 architecture, the 64-bit version of the x86 instruction set, so 64-bit integer arithmetic and logical operations are their primary architecture features and they can operate directly on 64-bit integers. C compiler gcc supports also unsigned 128 bit integers. As we will see below, we shall perform square root computing of the sum of two squares, so 2^63 was chosen to prevent owerflow of 128 bit integers. In fact 2^63 should be enough for our purposes. With the current program speed they will need more than 1 million years on single CPU core to reach 2^63. Ok, now let's return to Girard representations.
+Probably we have to turn aside and explain why 2^63 was chosen as a higher limit for investigated numbers. The reason is very simple: as we know, most of modern computer CPUs are built on x86_64 architecture, the 64-bit version of the x86 instruction set, so 64-bit integer arithmetic and logical operations are their primary architecture features and they can operate directly on 64-bit integers. C compiler gcc supports also unsigned 128 bit integers. As we will see below, we shall perform square root computing of the sum of two squares, so 2^63 was chosen to prevent owerflow of 128 bit integers. In fact 2^63 should be enough for our purposes. With the current program speed they will need more than 1 million years on single CPU core to reach 2^63. Ok, now let's return to Girard representations.
 
 Since we know the amount of factors of g and their unique and only one Girard representation, we will apply the following routine to construct all Girard representations of g^2:
 
@@ -147,18 +147,13 @@ Since we know the amount of factors of g and their unique and only one Girard re
 ## Almost-perfect cuboids
 
 Forasmuch we had known the results of previous searches and did not expect to find a perfect cuboid in ranges at least up to 5 
-cdot 10^{13, we decided to search not only a perfect cuboid, but also so-called almost-perfect cuboids.
+cdot 10^13, we decided to search not only a perfect cuboid, but also so-called almost-perfect cuboids.
 
-An almost-perfect cuboid has one of the 7 lengths irrational, the other 6 lengths are rational. We had known about 3 types of almost-perfect cuboids, called 
-textit{Body, 
-textit{Edge and 
-textit{Face cuboids.
+An almost-perfect cuboid has one of the 7 lengths irrational, the other 6 lengths are rational. We had known about 3 types of almost-perfect cuboids, called _Body_, _Edge_ and _Face_ cuboids.
 
 Body cuboids have irrational body diagonal and therefore were not achievable for our application because of chosen direction of attack.
 
-For the Edge cuboid, one of the edges a, b, c is irrational. The Face cuboid has just one of the face diagonals d, e, f irrational. We had found that Edge and Face are completely achievable for the program. And, it is important, the search completely discovers them. It means any 
-textit{primitive Face and Edge cuboid, like a perfect cuboid, must have the body diagonal as a product of primes of the form 4k+1. We found who is engaged in such kind of research, he was Randall L. Rathbun. As of May 2017 he published 
-cite{rathbun 155,151 found by him cuboids with the smallest integer edge under 157,000,000,000. We compared his results with our own and found they are absolutely identical in ranges where they are comparable.
+For the Edge cuboid, one of the edges a, b, c is irrational. The Face cuboid has just one of the face diagonals d, e, f irrational. We had found that Edge and Face are completely achievable for the program. And, it is important, the search completely discovers them. It means any primitive_ Face and Edge cuboid, like a perfect cuboid, must have the body diagonal as a product of primes of the form 4k+1. We found who is engaged in such kind of research, he was Randall L. Rathbun. As of May 2017 he published 155,151 found by him cuboids with the smallest integer edge under 157,000,000,000. We compared his results with our own and found they are absolutely identical in ranges where they are comparable.
 
 After that Randall inspired us to add also additional, more specific type of almost-perfect cuboids: a cuboid with irrational Gaussian edge. We found that we also can add such type of cuboids without affecting the performance of the program, but unfortunately their search will not exhaustive. For instance [(a, b, c), (d, e, f), g] = [(√-426400, 108, 725), (644i, 315, 733), 333] is not achievable for our program. In response we noticed that Randall's cuboid table is incomplete too, since we found a way to generate new ones cuboids with some lengthes in complex numbers from known one. For instance, Face cuboid [(a, b, c), (d, e, f), g] = [(104,153,672), (185,680,√474993), 697] can produce at least 11 new different cuboids:
 
@@ -191,8 +186,7 @@ If we take into account the fact that we can multiply all lengthes of 12 above c
 
 All 24 cuboids are different, it's obvious and also it is not difficult to prove that they can not be produced by some other almost-perfect cuboid in real numbers, because for all of them max integer part from all rational lengthes is equal to 697. All cases are obtained combinatorially and do not produce additional integer parts of lengthes, so even if, let's imagine, some other almost-perfect cuboid has the body diagonal equal to 697, it has different from this cuboid lengthes.
 
-Note, the combinatorial method for obtaining cuboids nevertheless generates 2 new under square root expressions: √428175 and √496625. Until the opposite is proven we assumed that these radicands can turn out to be a full squares, so potentially almost-perfect cuboid can produce so-called 
-textit{Perfect Complex cuboids.
+Note, the combinatorial method for obtaining cuboids nevertheless generates 2 new under square root expressions: √428175 and √496625. Until the opposite is proven we assumed that these radicands can turn out to be a full squares, so potentially almost-perfect cuboid can produce so-called _Perfect Complex_ cuboids.
 
 We found that for cuboids in complex numbers their ability to produce new derivative cuboids does not depend on what is irrational side, an edge or a face diagonal, but whether cuboid contains face diagonals in complex numbers. That is why we had decided to change Randall's notation of almost-perfect cuboids in complex numbers and called them:
 
