@@ -110,7 +110,7 @@ After the sieving (and, actually, the factorization) we got only right candidate
 
 We experimented with different methods of integer factorization (SQUFOF, Brent methods), but stopped at old-school Eratosthenes sieve. It does sieve and factorization simultaneously. The program received a powerful acceleration after the transition to the batch sieving. It means a given range is divided into fixed size smaller sections and every section entirely undergoes a procedure of sieving. An optimal size of the section is a subject of a separate study. Theoretically section size increasing should reduce program execution time since it needs less sieving loops, but in fact batch size growth causes also linear growth of memory usage and from a particular level of batch size the benefit of fewer sieving loops is leveling down by increasing requirements to consumed by the program memory. As far as we planned to publish single-core application, charge all available cores and do not confine the project by only those who has computers with tens of Gigabytes memory onboard, the task was do not have too high demands to the host's installed memory. So we chose 100000 as an optimal batch size.
 
-Decomposition of a prime p ≡ 1 mod 4
+## Decomposition of a prime p ≡ 1 mod 4
 
 We implemeted simplified Cornacchia's algorithm to compute x and y such that p = x^2 + y^2 when prime p ≡ 1 mod 4.
 
