@@ -146,14 +146,13 @@ Since we know the amount of factors of g and their unique and only one Girard re
 
 ## Almost-perfect cuboids
 
-Forasmuch we had known the results of previous searches and did not expect to find a perfect cuboid in ranges at least up to 5 
-cdot 10^13, we decided to search not only a perfect cuboid, but also so-called almost-perfect cuboids.
+Forasmuch we had known the results of previous searches and did not expect to find a perfect cuboid in ranges at least up to 5 · 10^13, we decided to search not only a perfect cuboid, but also so-called almost-perfect cuboids.
 
 An almost-perfect cuboid has one of the 7 lengths irrational, the other 6 lengths are rational. We had known about 3 types of almost-perfect cuboids, called _Body_, _Edge_ and _Face_ cuboids.
 
 Body cuboids have irrational body diagonal and therefore were not achievable for our application because of chosen direction of attack.
 
-For the Edge cuboid, one of the edges a, b, c is irrational. The Face cuboid has just one of the face diagonals d, e, f irrational. We had found that Edge and Face are completely achievable for the program. And, it is important, the search completely discovers them. It means any primitive_ Face and Edge cuboid, like a perfect cuboid, must have the body diagonal as a product of primes of the form 4k+1. We found who is engaged in such kind of research, he was Randall L. Rathbun. As of May 2017 he published 155,151 found by him cuboids with the smallest integer edge under 157,000,000,000. We compared his results with our own and found they are absolutely identical in ranges where they are comparable.
+For the Edge cuboid, one of the edges a, b, c is irrational. The Face cuboid has just one of the face diagonals d, e, f irrational. We had found that Edge and Face are completely achievable for the program. And, it is important, the search completely discovers them. It means any _primitive_ Face and Edge cuboid, like a perfect cuboid, must have the body diagonal as a product of primes of the form 4k+1. We found who is engaged in such kind of research, he was Randall L. Rathbun. As of May 2017 he published 155,151 found by him cuboids with the smallest integer edge under 157,000,000,000. We compared his results with our own and found they are absolutely identical in ranges where they are comparable.
 
 After that Randall inspired us to add also additional, more specific type of almost-perfect cuboids: a cuboid with irrational Gaussian edge. We found that we also can add such type of cuboids without affecting the performance of the program, but unfortunately their search will not exhaustive. For instance [(a, b, c), (d, e, f), g] = [(√-426400, 108, 725), (644i, 315, 733), 333] is not achievable for our program. In response we noticed that Randall's cuboid table is incomplete too, since we found a way to generate new ones cuboids with some lengthes in complex numbers from known one. For instance, Face cuboid [(a, b, c), (d, e, f), g] = [(104,153,672), (185,680,√474993), 697] can produce at least 11 new different cuboids:
 
