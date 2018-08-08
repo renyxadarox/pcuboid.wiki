@@ -1,4 +1,5 @@
 # Distributed search for a perfect cuboid
+### Alexander Belogourov
 ## Abstract
 ### If a perfect cuboid exists, its body diagonal exceeds 2^53
 
@@ -254,4 +255,4 @@ As expected a perfect cuboid had not been found, but we had discovered:
 
 All almost-perfect cuboids were verified and confirmed.
 
-After a short discussion we had found a way to accelerate the program at the expense of refusal almost-perfect cuboids search. Our new version is more than 4 times faster then the previous was, so we are going to launch it soon and expect to achieve at least 2^53 in the nearest 2-3 years. After that we are going to open source for every interested and maybe for further optimizations. To be honest, very unlikely a perfect cuboid exists at all, so we rather expect the project probable achievement will become the only short abstract: "If a perfect cuboid exists, its body diagonal exceeds N". The only question is how high this N will.
+After a short discussion we had found a way to accelerate the program at the expense of refusal almost-perfect cuboids search. Our new version is more than 4 times faster then the previous was, so we launched it and expect to achieve at least 2^53 before the end of 2018. After that we are going to open source for every interested and maybe for further optimizations. To be honest, very unlikely a perfect cuboid exists at all, so we rather expect the project probable achievement will become the only short abstract: "If a perfect cuboid exists, its body diagonal exceeds N". The only question is how high this N will.
