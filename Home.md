@@ -248,4 +248,22 @@ As expected a perfect cuboid had not been found, but we had discovered:
 
 All almost-perfect cuboids were verified and confirmed.
 
-After a short discussion we had found a way to accelerate the program at the expense of refusal almost-perfect cuboids search. Our new version is more than 4 times faster then the previous was, so we launched it and expect to achieve at least 2^53 before the end of 2018. After that we are going to open source for every interested and maybe for further optimizations. To be honest, very unlikely a perfect cuboid exists at all, so we rather expect the project probable achievement will become the only short abstract: "If a perfect cuboid exists, its body diagonal exceeds N". The only question is how high this N will.
+After a short discussion we had found a way to accelerate the program at the expense of refusal almost-perfect cuboids search. Our new version was more than 4 times faster then the previous one, so we launched it at the range 2^50-2^51 and completed in 24 days with the result:
+
+* 6,665 Face cuboids
+* 13,330 Imaginary cuboids
+* 59,985 Twilight cuboids
+
+As you can see, all Imaginary and Twilight cuboids was derivated from Face cuboids in 2:1 and 9:1 ratios respectively. And there we should declaim that 6,665 Face cuboids is not a full amount of Face cuboids with body diagonal from the range 2^50-2^51. As a result of program acceleration we refused most of almost-perfect cuboids checks but found possible to save findings of some specific views of Face cuboids without significant impact on application performance... and also for fun. It's always better to know the program finds at least something than receive empty result from each workunit.
+
+We prolonged the search further and covered the range 2^51 (2,251,799,813,685,248) - 2^53 (9,007,199,254,740,992) in almost 9 months. And we had discovered a total of 208'896 different cuboids:
+
+* 17,408 Face cuboids
+* 34,816 Imaginary cuboids
+* 156,672 Twilight cuboids
+
+and the capacious abstract became:
+
+**If a perfect cuboid exists, its body diagonal exceeds 2^53**
+
+Honestly, very unlikely a perfect cuboid exists at all, so we rather expect the result of further project progress would become the only short abstract: "If a perfect cuboid exists, its body diagonal exceeds N". The only question is how high this N will.
