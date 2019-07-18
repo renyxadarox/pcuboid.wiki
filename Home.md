@@ -1,5 +1,6 @@
-# Distributed search for a perfect cuboid
+# Distributed computing search for a perfect cuboid
 ### Alexander Belogourov
+### 18 July, 2019
 ## Abstract
 ### If a perfect cuboid exists, its body diagonal exceeds 2^53
 
@@ -256,7 +257,7 @@ After a short discussion we had found a way to accelerate the program at the exp
 
 As you can see, all Imaginary and Twilight cuboids was derivated from Face cuboids in 2:1 and 9:1 ratios respectively. And there we should declaim that 6,665 Face cuboids is not a full amount of Face cuboids with body diagonal from the range 2^50-2^51. As a result of program acceleration we refused most of almost-perfect cuboids checks but found possible to save findings of some specific views of Face cuboids without significant impact on application performance... and also for fun. It's always better to know the program finds at least something than receive empty result from each workunit.
 
-We prolonged the search further and covered the range 2^51 (2,251,799,813,685,248) - 2^53 (9,007,199,254,740,992) in almost 9 months. And we had discovered a total of 208'896 different cuboids:
+We prolonged the search further and covered the range 2^51 (2,251,799,813,685,248) - 2^53 (9,007,199,254,740,992) in almost 9 months and discovered a total of 208'896 different cuboids:
 
 * 17,408 Face cuboids
 * 34,816 Imaginary cuboids
@@ -265,6 +266,8 @@ We prolonged the search further and covered the range 2^51 (2,251,799,813,685,24
 and the capacious abstract became:
 
 **If a perfect cuboid exists, its body diagonal exceeds 2^53**
+
+October 16, 2018, the 3rd Batch was completed. Totally we had spent 227.66 CPU Years and had contributed 172,304,137,008 GFlops (172.3 quintillion floating-point operations).
 
 After that we decided to suspend the project for application code review and since you have already here, we kindly offer you to take part in algorithm and code analysis to be sure our efforts were not in vain.
 
