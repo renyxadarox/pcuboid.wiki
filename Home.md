@@ -266,4 +266,6 @@ and the capacious abstract became:
 
 **If a perfect cuboid exists, its body diagonal exceeds 2^53**
 
+After that we decided to suspend the project for application code review and since you have already here, we kindly offer you to take part in algorithm and code analysis to be sure our efforts were not in vain.
+
 Honestly, very unlikely a perfect cuboid exists at all, so we rather expect the result of further project progress would become the only short abstract: "If a perfect cuboid exists, its body diagonal exceeds N". The only question is how high this N will.
